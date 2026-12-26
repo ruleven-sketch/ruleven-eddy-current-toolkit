@@ -4,6 +4,7 @@ Open-source engineering utilities and field verification templates for **eddy-cu
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
 [![Python 3.6+](https://img.shields.io/badge/Python-3.6%2B-blue.svg)](python/ruleven_ec_tools.py)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25656668.svg)](https://doi.org/10.5281/zenodo.25656668)
 [![Docs: ruleven.com](https://img.shields.io/badge/Docs-ruleven.com%2Fen%2F-E60000.svg)](https://ruleven.com/en/downloads/)
 
 ---
@@ -87,6 +88,7 @@ python3 -m unittest discover -s python -v
 
 ## Related Open Technical Resources
 
+- **Companion Technical Note PDF (Zenodo Open Access · DOI `10.5281/zenodo.25656668`)**: [doi.org/10.5281/zenodo.25656668](https://doi.org/10.5281/zenodo.25656668)
 - **Ruleven C Series Platform (C1 / C2 / C3, 60–480 kHz)**: [ruleven.com/en/products/](https://ruleven.com/en/products/)
 - **Open PDF Manuals, Field Guides & Enterprise Standard (`Q/RLV 001-2026`)**: [ruleven.com/en/downloads/](https://ruleven.com/en/downloads/)
 - **Skin Depth & Frequency Selection Guide**: [ruleven.com/en/insights/frequency-and-skin-depth-selection/](https://ruleven.com/en/insights/frequency-and-skin-depth-selection/)
