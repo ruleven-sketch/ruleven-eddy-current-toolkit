@@ -1,6 +1,6 @@
 # Ruleven Wirbelstrom-Leitfähigkeits-Toolkit
 
-**Sprachen:** [English](README.md) · **Deutsch**
+**Sprachen:** [English](README.md) · **Deutsch** · [简体中文](README.zh-CN.md)
 
 Open-Source-Hilfsprogramme und Prüfvorlagen für die **zerstörungsfreie Wirbelstrom-Leitfähigkeitsmessung an nicht ferromagnetischen Metallen** (Aluminium-, Kupfer- und Titanlegierungen), gepflegt von **[Ruleven](https://ruleven.com/de/)**.
 

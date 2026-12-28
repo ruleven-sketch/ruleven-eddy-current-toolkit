@@ -1,6 +1,6 @@
 # Ruleven Eddy-Current Conductivity Toolkit
 
-**Languages:** **English** · [Deutsch](README.de.md)
+**Languages:** **English** · [Deutsch](README.de.md) · [简体中文](README.zh-CN.md)
 
 Open-source engineering utilities and field verification templates for **eddy-current electrical conductivity testing of non-ferromagnetic metals** (aluminum, copper, and titanium alloys), maintained by **[Ruleven](https://ruleven.com/en/)**.
 
