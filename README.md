@@ -1,5 +1,7 @@
 # Ruleven Eddy-Current Conductivity Toolkit
 
+**Languages:** **English** · [Deutsch](README.de.md)
+
 Open-source engineering utilities and field verification templates for **eddy-current electrical conductivity testing of non-ferromagnetic metals** (aluminum, copper, and titanium alloys), maintained by **[Ruleven](https://ruleven.com/en/)**.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
@@ -15,7 +17,8 @@ Open-source engineering utilities and field verification templates for **eddy-cu
 | --- | --- |
 | [`python/ruleven_ec_tools.py`](python/ruleven_ec_tools.py) | Zero-dependency Python 3 library & CLI for unit conversion (`%IACS ↔ MS/m ↔ Ω·mm²/m ↔ μΩ·cm`), standard skin-depth calculation (`δ` / `3δ` across 60–480 kHz), linear 20 °C temperature normalization, and working-block verification (`Q/RLV 001-2026 A/1`). |
 | [`python/test_ruleven_ec_tools.py`](python/test_ruleven_ec_tools.py) | Automated unit tests validating all analytical and metrology formulas. |
-| [`templates/working_block_check_template.csv`](templates/working_block_check_template.csv) | Blank routine verification spreadsheet (Excel / LibreOffice compatible) matching the Ruleven C Series Working Block Check Worksheet (`Xm`, `δ`, and `R` formulas included). |
+| [`templates/working_block_check_template.csv`](templates/working_block_check_template.csv) | Formula-free, recording-only blank CSV worksheet (UTF-8, locale-safe across US/EU spreadsheet tools and Python/LIMS pipelines) separating 5-reading routine checks, 5–10 reading indication error checks, and 10-reading repeatability checks (`Q/RLV 001-2026 A/1`). |
+| [`templates/working_block_check_template.xlsx`](templates/working_block_check_template.xlsx) | Native Excel / LibreOffice workbook with automated `Xm`, `δ_rel`, and separate 10-reading `R` formulas (plus an illustrative `Worked_Example_Demo` tab for formula verification). |
 | [`templates/field_measurement_log_template.csv`](templates/field_measurement_log_template.csv) | Structured shop-floor audit log designed to pair with offline USB Type-C conductivity meter exports. |
 
 ---
